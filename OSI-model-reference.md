@@ -24,4 +24,21 @@
 
 **Transport layer**
 
-- 
+- Transport layer uses either the TCP or UDP transportation protocols and port numbers to transfer data.
+- It reassembles data fot individual connections between the end devices.
+- it breaks down the larger files into smaller ones to reduce the loss of data while transmission.
+- TCP is used for reliablity where data loss is not acceptable.
+- UDP is used where speed is important over reilability.
+- Port number is used to distinguish between the end devices using the same services.
+
+**Network layer**
+
+- The network layer provides connectivity between two host systems that may be located on geographically seperated networks.
+- The network layer is the layer that manages the connectivity of the hosts by provuiding logical addressing.
+- The most important information used in the this layer are the source and the destination IP addresses.
+
+**Data-link layer**
+
+- The data link layer determines the how data is formatted for transmission and how access to the physical layer is controlled.
+- It also typically includes error detection and correction to ensure a reliable delivery of data.
+- The most important information in the data link layer is the source and destination layer 2 addresses. 
