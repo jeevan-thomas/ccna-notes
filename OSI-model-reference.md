@@ -2,7 +2,7 @@
 
 # A better way to remember the OSI model
 
-# Please do no not throw away sausage pizza away
+# Please do not throw sausage pizza away
 
 **Application Layer**
 
