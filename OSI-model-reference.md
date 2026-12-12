@@ -42,3 +42,10 @@
 - The data link layer determines the how data is formatted for transmission and how access to the physical layer is controlled.
 - It also typically includes error detection and correction to ensure a reliable delivery of data.
 - The most important information in the data link layer is the source and destination layer 2 addresses. 
+
+**Physical layer**
+
+- The physical layer concerns the physical components of the network, eg: Cables used in the netwok.
+- The physical link enables bit transmission between the devices.
+- It defines the specifications needed for  activating, maintaining, and deactivating the physical link between end devices.
+- For example the voltage levels,physical data rates, maximum transmission distances, physical connectors etc..
